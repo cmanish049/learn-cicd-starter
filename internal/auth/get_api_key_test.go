@@ -30,7 +30,7 @@ func TestGetAPIKey(t *testing.T) {
 		{
 			name:          "valid API key",
 			authorization: "ApiKey secret",
-			want:          "deliberately-wrong",
+			want:          "secret",
 		},
 	}
 
